@@ -1,0 +1,18 @@
+The useRef hook in React is a special function that allows you to persist values between renders.
+ It is used to store mutable values that do not cause a re-render when updated and to access DOM elements directly.
+
+ Key Points:
+ ---------------
+ 
+Persistent Values: The useRef hook allows you to create a reference to a value that will persist between renders, 
+ensuring that the value remains intact even if other parts of the component change.
+
+DOM Element Access: The useRef hook is instrumental in working with DOM elements.
+ It allows you to obtain a reference to a specific DOM element and perform operations on it.
+
+No Re-rendering: Unlike useState, changes to a useRef object do not trigger re-renders of the component.
+
+Initialization: The useRef hook takes an initial value as an argument, 
+which is set as the value of the current property of the returned ref object.
+
+Mutation: The returned ref object is mutable, allowing you to update and reference its value directly.
