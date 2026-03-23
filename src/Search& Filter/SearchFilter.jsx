@@ -23,7 +23,7 @@ useEffect(() => {
      );
   return (
     <div>
-        <h2>Searching and Filtering</h2>
+        <h2>Searching and Filtering api data</h2>
        Search Here: <input type="text" value={searchitem} onChange={(e)=>setSearchItem(e.target.value)}/>
      <table className='table table-hover'>
         <thead>
